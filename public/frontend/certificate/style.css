@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Texturina:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+  width: 80%;
+  margin: auto;
+}
+
+.main_body{
+  background-color: #FAF3E1;
+  border: 30px solid transparent;
+  border-image-source: url(7.png);
+  border-image-slice: 50;
+  border-image-repeat: round;
+}
+
+.inner_section{
+  border: 1px solid #A4702B;
+  padding: 10px;
+}
+
+.certificate_header{
+  display: flex;
+  flex-wrap: wrap;
+  flex: 100%;
+  text-align: center;
+  color: #A38257;
+  vertical-align: middle;
+}
+
+.certificate_header .code, .certificate_header .date{
+  flex: 25%;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+.certificate_header .heading{
+  flex: 50%;
+  font-family:'Texturina', serif;
+  font-size: 25px;
+}
+
+.certificate_header .heading .heading_of_application{
+  display: flex;
+  flex: 90%;
+  justify-content: center;
+}
+
+.certificate_header .heading .heading_of_application img{
+  width: 50px;
+}
+
+.certificate_header .heading .certification_name{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.certificate_header .heading .certificate_present_to{
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+
+.cetificate_holder{
+  display: flex;
+  flex: 100%;
+  justify-content: center;
+}
+
+.cetificate_holder img{
+  width: 100px;
+  height: 100px;
+}
+
+.cetificate_holder span{
+  width: 60%;
+  text-align: center;
+  color: #A4702B;
+  font-family: 'Yellowtail', cursive;
+  font-size: 70px;
+}
+
+
+.certification_desc {
+  margin-top: 50px;
+  display: flex;
+  flex: 100%;
+  justify-content: center;
+}
+
+
+.certification_desc p{
+  width: 85%;
+  text-align: center;
+  color: #A4702B;
+  font-size: 15px;
+}
+
+.certification_desc img{
+  width: 160px;
+  height: 160px;
+}
+
+.signature_and_logo{
+  display: flex;
+  flex: 100%;
+  margin-top: 50px;
+  margin-left: 20px;
+  margin-right: 20px;
+  justify-content: space-around;
+}
+
+.signature_and_logo .signature{
+  flex: 15%;
+}
+
+.signature .signature_img img{
+  height: 50px;
+  margin-left: 50px;
+}
+
+
+
+.signature_and_logo .signature .designation{
+  text-align: center;
+  color:#A4702B;
+  border-top: 1px solid gray;
+}
+
+.signature_and_logo .logo{
+  flex: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.signature_and_logo .logo img{
+  width: 45%;
+  justify-content: center;
+}
+
+

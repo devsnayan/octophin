@@ -1,0 +1,89 @@
+.breadcrumb {
+    background-image: url(../images/autumn-5704791_1920.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    margin: 0;
+    text-align: center;
+    position: relative;
+}
+.breadcrumb::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000226;
+    opacity: .5;
+}
+.breadcrumb h2{
+    
+color: #fff;
+    
+text-align: center !important;
+    
+margin: auto;
+    
+font-size: 70px;
+    
+position: relative;
+}
+.breadcrumb-item {
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff !important;
+}
+.events_tumbnail{
+
+}
+.events_tumbnail h1{
+    
+color: #fff;
+    
+font-size: 35px;
+    
+margin: 20px 0;
+} 
+.events_tumbnail p{
+    
+}
+.events_tumbnail span{
+        
+color: #fff;
+font-size: 14px;
+}
+.events-description {
+
+}
+.events-description h1{
+    
+color: #fff;
+    
+font-size: 60px;
+}
+.events-description button{
+    
+background: transparent;
+    
+border: none;
+    
+color: #ff8e6e;
+    
+border: 2px solid #ff8e6e;
+    
+border-radius: 0;
+    
+padding: 15px 25px;
+    
+font-size: 20px;
+    
+font-weight: 600;
+}
+.events-description p{
+    
+color: #fff;
+    
+margin: 20px 0;
+}

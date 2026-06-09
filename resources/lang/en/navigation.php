@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'login' => 'Login',
+    'join' => 'Join Us',
+    'dashboard' => 'Dashboard',
+    'language' => 'Language',
+    'en' => 'English',
+    'bn' => 'Bangla',
+    'email' => 'Email',
+    'facebook' => 'Facebook',
+    'twitter' => 'Twitter',
+    'instagram' => 'Instagram',
+    'library' => 'Library',
+    'megazine' => 'Megazine',
+    'news' => 'News',
+    'courses' => 'Courses',
+    'octbody' => 'Octophin Body',
+    'chapters' => 'Chapters',
+    'facts' => 'Ocean Facts',
+    'content' => 'Content',
+    'video' => 'Video',
+    'poster' => 'Poster',
+    'blog' => 'Blog',
+];

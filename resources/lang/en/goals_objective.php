@@ -1,0 +1,25 @@
+<?php
+
+return [
+      'title' => 'goals and objectives',
+      'one_title' => 'Know The Ocean',
+      'one_des' => 'Introducing ocean literacy through graphical representation & videography with the motto "Know The Ocean".',
+      'two_title' => 'Spreading Awareness',
+      'two_des' => 'Spreading mass awareness to make people realize the cruciality of the blues of the planet.',
+      'three_title' => 'Sustainable Development',
+      'three_des' => 'Making the fullest if United Nations Decade of Ocean Science for Sustainable Development (2021 - 2030) by working on SDG 14: Life Below Winter.',
+      'four_title' => 'Bringing Experts Together',
+      'four_des' => 'Bringing the worldwide ocean community of experts, students and volunteers together to enforce our ocean-conscious voice.',
+      'five_title' => 'New Blue Economy',
+      'five_des' => 'Generelizing the term "New Blue Economy" to identify activities that improve the human-ocean relationship.',
+      'six_title' => 'Acting On Issues',
+      'six_des' => 'Acting on issues like costal preservation, sustaining marine & costal ecosystem, ensuring proper extraction of marine and coastal resources in compliance with the laws of United Nations Convention on the Law of the Sea (UNCLOS).',
+      'seven_title' => 'Preventing Pollutions',
+      'seven_des' => 'Being vocal in preventing ocean pollution and inspire everyone to create a pollution free planet.',
+      'eight_title' => 'Make Peoples Realization',
+      'eight_des' => 'Making people realize what the ocean provides them and how they harm the ocean.',
+      'nine_title' => 'Octophin Week',
+      'nine_des' => 'Celebrating international days related to the ocean and its endangered species, observe "Octophin Week" yearly to reach more people and leave more impact.',
+      'ten_title' => 'Arranging Campaigns',
+      'ten_des' => 'Involving the little ones and young energy with the oceanic society by arranging campaigns in schools and colleges.',
+];

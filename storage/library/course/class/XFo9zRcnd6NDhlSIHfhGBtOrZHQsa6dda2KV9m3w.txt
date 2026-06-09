@@ -1,0 +1,9 @@
+CPanel URL : octophin.org:2083
+Username : octophin
+Password : h0t:BDB4.oe6T6
+
+
+
+db Name: octophin_database
+db user: octophin_dbuser
+db userpass: ,+HW9{JnbhFO
